@@ -1195,7 +1195,7 @@ pub static RULES: &[Rule] = &[
         "code.open-redirect",
         Medium,
         cs,
-        r"\b(?:Response\.)?Redirect(?:Permanent)?\s*\(\s*(?:Request|request)\.(?:QueryString|Query)\b|\bResults\.Redirect\s*\(\s*request\.Query\b",
+        r"\b(?:Response\.)?Redirect(?:Permanent)?\s*\(\s*(?:Request|request)\.(?:QueryString|Query|Form)\b|\bResults\.Redirect\s*\(\s*request\.(?:Query|Form)\b",
         None,
         "The redirect target is taken from the request, so a crafted link can send users to any site from your domain (open redirect).",
         "Redirect only to a fixed path or a URL on an allow list; never pass request input straight to redirect."

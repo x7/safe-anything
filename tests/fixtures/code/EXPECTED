@@ -633,3 +633,6 @@ api/Path.cs:1 code.path-traversal
 api/Path.cs:2 code.path-traversal
 api/yaml_full_load.py:1 code.unsafe-deserialization
 api/yaml_full_load.py:2 code.unsafe-deserialization
+api/RedirectForm.cs:1 code.open-redirect
+api/RedirectForm.cs:2 code.open-redirect
+api/RedirectForm.cs:3 code.open-redirect
