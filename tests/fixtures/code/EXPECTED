@@ -633,3 +633,6 @@ api/Path.cs:1 code.path-traversal
 api/Path.cs:2 code.path-traversal
 api/yaml_full_load.py:1 code.unsafe-deserialization
 api/yaml_full_load.py:2 code.unsafe-deserialization
+api/ssrf_cookie.php:2 code.ssrf
+api/ssrf_cookie.php:3 code.ssrf
+api/ssrf_cookie.php:4 code.ssrf

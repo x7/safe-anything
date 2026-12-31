@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Code: `code.ssrf` now also reports `file_get_contents($_COOKIE[...])` and `curl_init($_COOKIE[...])`. `$_GET` already counted. A fixed URL stays quiet.
 - Code: `code.file-inclusion` now also reports `include`/`require` when request input is joined after a fixed directory (`include 'pages/' . $_GET['p']`). A path that is not request input stays quiet.
 - Code: `code.jwt-none` now also reports `algorithms='none'` as a string, not only a list, tuple or set.
   `algorithms='HS256'` stays quiet, and so do a longer name such as `compression_algorithms='none'` and an error
