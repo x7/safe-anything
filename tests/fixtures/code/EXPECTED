@@ -633,3 +633,6 @@ api/Path.cs:1 code.path-traversal
 api/Path.cs:2 code.path-traversal
 api/yaml_full_load.py:1 code.unsafe-deserialization
 api/yaml_full_load.py:2 code.unsafe-deserialization
+web/ng_bind.html:1 code.xss-v-html
+web/ng_bind.html:2 code.xss-v-html
+web/ng_bind.html:4 code.xss-v-html

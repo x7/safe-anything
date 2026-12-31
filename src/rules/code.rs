@@ -394,7 +394,7 @@ pub static RULES: &[Rule] = &[
         "code.xss-v-html",
         Medium,
         vue_svelte,
-        r#"\bv-html\s*=|\{@html\s"#,
+        r#"\bv-html\s*=|\{@html\s|\bng-bind-html\s*="#,
         Some(SANITIZER),
         "Raw HTML is rendered from a variable; with user content this is XSS.",
         "Use text interpolation, or sanitize the HTML before rendering it."
